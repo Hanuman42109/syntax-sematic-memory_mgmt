@@ -1,0 +1,23 @@
+# C++
+*.o
+*.out
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Java
+Java/*.class
+Java/*.jar
+
+# Python
+__pycache__/
+*.pyc
+
+# Node/JavaScript
+node_modules/
+npm-debug.log
+
+# OS Generated
+.DS_Store
+Thumbs.db
